@@ -81,22 +81,22 @@ On the next page go to `Mappers` tab and click on the `Configure a new mapper
 
 Now click the Clients button on the left navigation bar, then select the client for the Angular application you created earlier. Go to the Client scopes tab and click on the Add client scope button. Select the Client scope we created and add it as the Default type. Repeat the process for the dotnet client and add client scope to it as well.
 
-![image.png](/.attachments/image-26c85097-29e7-404a-855b-5d2aafea5bb4.png)
+<img width="1970" height="783" alt="image" src="https://github.com/user-attachments/assets/2589c2cb-5d99-404a-b5e1-7ef2b3c4e8af" />
 
-![image.png](/.attachments/image-2324c89f-e910-44bf-938b-19296347572c.png)
+<img width="1964" height="1090" alt="image" src="https://github.com/user-attachments/assets/010749f7-16e9-46fa-b06b-b0818b158bfe" />
 
-![image.png](/.attachments/image-af6c9daa-c3b3-445e-aac6-995356b1a380.png)
+<img width="1400" height="928" alt="image" src="https://github.com/user-attachments/assets/21807a5e-2d56-4be9-b1c6-cafb9a6d03d4" />
 
 ---
 
 ## Dotnet API
 
-![image.png](/.attachments/image-05ef184c-34e6-4850-8fc8-4f025730e68e.png)
+<img width="1960" height="1159" alt="image" src="https://github.com/user-attachments/assets/fd3fa133-756d-492f-9050-d0062c91a0a5" />
 
-![image.png](/.attachments/image-28bf39a4-6697-4a7d-b07a-3cfbecc34032.png)
+<img width="1846" height="1163" alt="image" src="https://github.com/user-attachments/assets/41dd7873-f0a2-43d3-81b6-d21e33eac869" />
 
-![image.png](/.attachments/image-396b44ad-4709-4b7c-a567-af3a49128fd8.png)
+<<img width="1969" height="1135" alt="image" src="https://github.com/user-attachments/assets/dd9385d5-906b-40d9-91bf-5bdb6ca99f52" />
 
-![image.png](/.attachments/image-55eb6e06-e14c-4925-94a6-c5f14753fdaf.png)
+<img width="1961" height="1163" alt="image" src="https://github.com/user-attachments/assets/c5e9280f-e5fb-4ac2-9c26-14a065ab1148" />
 
-![image.png](/.attachments/image-8b8e1076-cbc7-480c-a13c-be67b775cbb2.png)
+<img width="1085" height="603" alt="image" src="https://github.com/user-attachments/assets/b7cd0276-a1f3-4918-8cb2-d8a2bdc2dc10" />
